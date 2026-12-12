@@ -1,5 +1,6 @@
 # Drawer-rail-replacement
-<h1>Drawer rail replacement for my broken one</h1>
+<h1>Drawer rail replacement for my broken one</h1></br>
+The drawer car slide on this this thing itself (this is for a very old drawer) and it will secure itself into the furniture with the 3 pegs but if you want, you can also secure it with 2 screws trough the 2 holes. </br>
 I made this with Shapr3d and because the original broke. I also attached the sliced 3d print (gcode) files for 256^3 cool built plate (30C°) </br>
 lenght: 312mm</br>
 
